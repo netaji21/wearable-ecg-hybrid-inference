@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.venv/
+venv/
+*.md
+README.md
+.DS_Store
+.vscode/
+.idea/
+
+# Don't ship these into the image
+make_placeholder_model.py
+test_events/

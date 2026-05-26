@@ -1,0 +1,12 @@
+Put the data in here from this link: https://physionet.org/content/mitdb/1.0.0/
+
+Rename the folder to be mitbih
+
+So it should go data/raw/mitbih
+and the folder you download from the link rename to mitbih and put it in raw
+
+Run: python preprocess_mitbih.py
+
+Then: python train_edge_model.py
+
+Then: python ecg_simulator.py

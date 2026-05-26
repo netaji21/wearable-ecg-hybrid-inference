@@ -1,0 +1,649 @@
+{
+  "cloud": {
+    "stable": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.89,
+        "f1": 0.6043,
+        "precision": 0.5122,
+        "recall": 0.7368,
+        "confusion_matrix": [
+          [
+            403,
+            40
+          ],
+          [
+            15,
+            42
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 327.79,
+          "median": 205.68,
+          "p95": 1494.62
+        },
+        "e2e_ms": {
+          "mean": 951.82,
+          "median": 362.42,
+          "p95": 6806.4
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 7200.0,
+        "mean_bytes_per_window_all": 7200.0,
+        "total_bytes_transmitted": 3600000,
+        "n_windows_transmitted": 500,
+        "n_windows_edge_only": 0
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      }
+    },
+    "degraded": {
+      "n_rows": 483,
+      "classification": {
+        "n_valid": 483,
+        "accuracy": 0.8944,
+        "f1": 0.6165,
+        "precision": 0.5325,
+        "recall": 0.7321,
+        "confusion_matrix": [
+          [
+            391,
+            36
+          ],
+          [
+            15,
+            41
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 218.94,
+          "median": 212.93,
+          "p95": 255.51
+        },
+        "e2e_ms": {
+          "mean": 382.07,
+          "median": 373.95,
+          "p95": 450.03
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 7200.0,
+        "mean_bytes_per_window_all": 7200.0,
+        "total_bytes_transmitted": 3477600,
+        "n_windows_transmitted": 483,
+        "n_windows_edge_only": 0
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 483,
+        "resilience_pct": 96.6
+      }
+    },
+    "contention": {
+      "n_rows": 436,
+      "classification": {
+        "n_valid": 436,
+        "accuracy": 0.8945,
+        "f1": 0.6034,
+        "precision": 0.5303,
+        "recall": 0.7,
+        "confusion_matrix": [
+          [
+            355,
+            31
+          ],
+          [
+            15,
+            35
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 228.74,
+          "median": 221.51,
+          "p95": 274.84
+        },
+        "e2e_ms": {
+          "mean": 395.64,
+          "median": 386.04,
+          "p95": 473.01
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 7200.0,
+        "mean_bytes_per_window_all": 7200.0,
+        "total_bytes_transmitted": 3139200,
+        "n_windows_transmitted": 436,
+        "n_windows_edge_only": 0
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 436,
+        "resilience_pct": 87.2
+      }
+    },
+    "offline": {
+      "n_rows": 0,
+      "classification": {
+        "n_valid": 0,
+        "accuracy": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "confusion_matrix": null
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "e2e_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 0
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 0,
+        "resilience_pct": 0.0
+      }
+    }
+  },
+  "edge": {
+    "stable": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.842,
+        "f1": 0.4234,
+        "precision": 0.3625,
+        "recall": 0.5088,
+        "confusion_matrix": [
+          [
+            392,
+            51
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 0.39,
+          "median": 0.38,
+          "p95": 0.41
+        },
+        "e2e_ms": {
+          "mean": 104.29,
+          "median": 93.84,
+          "p95": 164.68
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0.0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 500
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      }
+    },
+    "degraded": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.842,
+        "f1": 0.4234,
+        "precision": 0.3625,
+        "recall": 0.5088,
+        "confusion_matrix": [
+          [
+            392,
+            51
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 0.39,
+          "median": 0.38,
+          "p95": 0.41
+        },
+        "e2e_ms": {
+          "mean": 97.64,
+          "median": 86.29,
+          "p95": 165.69
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0.0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 500
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      }
+    },
+    "contention": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.842,
+        "f1": 0.4234,
+        "precision": 0.3625,
+        "recall": 0.5088,
+        "confusion_matrix": [
+          [
+            392,
+            51
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 0.39,
+          "median": 0.39,
+          "p95": 0.42
+        },
+        "e2e_ms": {
+          "mean": 94.95,
+          "median": 85.56,
+          "p95": 153.72
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0.0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 500
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      }
+    },
+    "offline": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.842,
+        "f1": 0.4234,
+        "precision": 0.3625,
+        "recall": 0.5088,
+        "confusion_matrix": [
+          [
+            392,
+            51
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 0.38,
+          "median": 0.38,
+          "p95": 0.41
+        },
+        "e2e_ms": {
+          "mean": 91.71,
+          "median": 82.78,
+          "p95": 151.46
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0.0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 500
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      }
+    }
+  },
+  "hybrid": {
+    "stable": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.878,
+        "f1": 0.5414,
+        "precision": 0.4737,
+        "recall": 0.6316,
+        "confusion_matrix": [
+          [
+            403,
+            40
+          ],
+          [
+            21,
+            36
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 167.29,
+          "median": 0.4,
+          "p95": 1450.57
+        },
+        "e2e_ms": {
+          "mean": 702.24,
+          "median": 97.35,
+          "p95": 5696.2
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 7200.0,
+        "mean_bytes_per_window_all": 2376.0,
+        "total_bytes_transmitted": 1188000,
+        "n_windows_transmitted": 165,
+        "n_windows_edge_only": 335
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      },
+      "routing": {
+        "route_reason_counts": {
+          "low_severity_skip_cloud": 333,
+          "ambiguous_escalation": 143,
+          "high_severity_escalation": 22,
+          "ambiguous_network_unavailable": 2
+        },
+        "route_reason_pct": {
+          "low_severity_skip_cloud": 66.6,
+          "ambiguous_escalation": 28.6,
+          "high_severity_escalation": 4.4,
+          "ambiguous_network_unavailable": 0.4
+        },
+        "severity_zone_counts": {
+          "low": 333,
+          "medium": 145,
+          "high": 22
+        },
+        "severity_zone_pct": {
+          "low": 66.6,
+          "medium": 29.0,
+          "high": 4.4
+        },
+        "route_decision_counts": {
+          "edge": 335,
+          "cloud": 165
+        },
+        "route_decision_pct": {
+          "edge": 67.0,
+          "cloud": 33.0
+        }
+      }
+    },
+    "degraded": {
+      "n_rows": 497,
+      "classification": {
+        "n_valid": 497,
+        "accuracy": 0.8712,
+        "f1": 0.5,
+        "precision": 0.4444,
+        "recall": 0.5714,
+        "confusion_matrix": [
+          [
+            401,
+            40
+          ],
+          [
+            24,
+            32
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 45.81,
+          "median": 0.4,
+          "p95": 218.79
+        },
+        "e2e_ms": {
+          "mean": 137.6,
+          "median": 88.03,
+          "p95": 317.32
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 7200.0,
+        "mean_bytes_per_window_all": 1550.1,
+        "total_bytes_transmitted": 770400,
+        "n_windows_transmitted": 107,
+        "n_windows_edge_only": 390
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 497,
+        "resilience_pct": 99.4
+      },
+      "routing": {
+        "route_reason_counts": {
+          "low_severity_skip_cloud": 333,
+          "ambiguous_escalation": 90,
+          "ambiguous_network_unavailable": 53,
+          "high_severity_escalation": 17,
+          "high_severity_network_unavailable": 4
+        },
+        "route_reason_pct": {
+          "low_severity_skip_cloud": 67.0,
+          "ambiguous_escalation": 18.11,
+          "ambiguous_network_unavailable": 10.66,
+          "high_severity_escalation": 3.42,
+          "high_severity_network_unavailable": 0.8
+        },
+        "severity_zone_counts": {
+          "low": 333,
+          "medium": 143,
+          "high": 21
+        },
+        "severity_zone_pct": {
+          "low": 67.0,
+          "medium": 28.77,
+          "high": 4.23
+        },
+        "route_decision_counts": {
+          "edge": 390,
+          "cloud": 107
+        },
+        "route_decision_pct": {
+          "edge": 78.47,
+          "cloud": 21.53
+        }
+      }
+    },
+    "contention": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.842,
+        "f1": 0.4234,
+        "precision": 0.3625,
+        "recall": 0.5088,
+        "confusion_matrix": [
+          [
+            392,
+            51
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 0.4,
+          "median": 0.39,
+          "p95": 0.42
+        },
+        "e2e_ms": {
+          "mean": 89.88,
+          "median": 83.23,
+          "p95": 141.85
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0.0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 500
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      },
+      "routing": {
+        "route_reason_counts": {
+          "low_severity_skip_cloud": 333,
+          "ambiguous_network_unavailable": 145,
+          "high_severity_network_unavailable": 22
+        },
+        "route_reason_pct": {
+          "low_severity_skip_cloud": 66.6,
+          "ambiguous_network_unavailable": 29.0,
+          "high_severity_network_unavailable": 4.4
+        },
+        "severity_zone_counts": {
+          "low": 333,
+          "medium": 145,
+          "high": 22
+        },
+        "severity_zone_pct": {
+          "low": 66.6,
+          "medium": 29.0,
+          "high": 4.4
+        },
+        "route_decision_counts": {
+          "edge": 500
+        },
+        "route_decision_pct": {
+          "edge": 100.0
+        }
+      }
+    },
+    "offline": {
+      "n_rows": 500,
+      "classification": {
+        "n_valid": 500,
+        "accuracy": 0.842,
+        "f1": 0.4234,
+        "precision": 0.3625,
+        "recall": 0.5088,
+        "confusion_matrix": [
+          [
+            392,
+            51
+          ],
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      "latency": {
+        "inference_ms": {
+          "mean": 0.39,
+          "median": 0.38,
+          "p95": 0.41
+        },
+        "e2e_ms": {
+          "mean": 90.33,
+          "median": 82.11,
+          "p95": 147.25
+        }
+      },
+      "bandwidth": {
+        "mean_bytes_per_window_sent": 0,
+        "mean_bytes_per_window_all": 0.0,
+        "total_bytes_transmitted": 0,
+        "n_windows_transmitted": 0,
+        "n_windows_edge_only": 500
+      },
+      "resilience": {
+        "total_attempted": 500,
+        "total_processed": 500,
+        "resilience_pct": 100.0
+      },
+      "routing": {
+        "route_reason_counts": {
+          "low_severity_skip_cloud": 333,
+          "ambiguous_network_unavailable": 145,
+          "high_severity_network_unavailable": 22
+        },
+        "route_reason_pct": {
+          "low_severity_skip_cloud": 66.6,
+          "ambiguous_network_unavailable": 29.0,
+          "high_severity_network_unavailable": 4.4
+        },
+        "severity_zone_counts": {
+          "low": 333,
+          "medium": 145,
+          "high": 22
+        },
+        "severity_zone_pct": {
+          "low": 66.6,
+          "medium": 29.0,
+          "high": 4.4
+        },
+        "route_decision_counts": {
+          "edge": 500
+        },
+        "route_decision_pct": {
+          "edge": 100.0
+        }
+      }
+    }
+  }
+}

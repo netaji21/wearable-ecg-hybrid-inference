@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------------------
+# Secrets and credentials
+# ---------------------------------------------------------------------------
+certs/
+*.pem
+*.pem.crt
+*.pem.key
+*.key
+*.crt
+AmazonRootCA*.pem
+credentials
+.aws/
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# OS cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Editors
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+
+# ---------------------------------------------------------------------------
+# Build / deploy artifacts
+# ---------------------------------------------------------------------------
+dist/
+build/
+*.zip
+lambda-deployment-*.zip
+
+# ---------------------------------------------------------------------------
+# Preprocessed data and model weights (regeneratable; too large for git)
+# These are reproducible by running models/preprocess_mitbih.py and the
+# training scripts under models/. See docs/setup.md.
+# ---------------------------------------------------------------------------
+*.h5
+*.keras
+*.tflite
+*.npy
+*.npz
+
+# Raw MIT-BIH downloads
+data/raw/*.dat
+data/raw/*.hea
+data/raw/*.atr
+data/raw/*.xws
+
+# Processed test arrays (large, regeneratable)
+edge-component/data/processed/X_test.npy
+edge-component/data/processed/y_test.npy
+
+# ---------------------------------------------------------------------------
+# Streamlit local settings
+# ---------------------------------------------------------------------------
+.streamlit/secrets.toml

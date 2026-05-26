@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: >-
+  Network-Aware Adaptive Task Offloading for ECG Anomaly
+  Detection in Wearable Healthcare Systems
+message: >-
+  If you use or reference this work, please cite the original
+  project report.
+type: software
+authors:
+  - given-names: Netaji
+    family-names: Meka
+    affiliation: Lehigh University
+  - given-names: Amanda
+    family-names: Fogel
+    affiliation: Lehigh University
+  - given-names: Rafa
+    family-names: Mantoan Borges
+    affiliation: Lehigh University
+abstract: >-
+  We compare three architectures for ECG anomaly detection on a
+  wearable healthcare device — a cloud-only baseline, an edge-only
+  baseline, and a network-aware adaptive hybrid system — deployed
+  on AWS IoT Core, AWS Lambda, and Amazon DynamoDB, and evaluated
+  on the MIT-BIH Arrhythmia Database across four simulated network
+  conditions. The hybrid pipeline extends prior severity-driven
+  offloading by treating live network latency, bandwidth, and CPU
+  load as additional decision variables. Across 6,000 ECG windows,
+  the hybrid system preserved 100% resilience across all conditions
+  while reducing bandwidth by 67% and Lambda compute cost by 83-100%
+  versus cloud-only.
+keywords:
+  - ecg
+  - anomaly detection
+  - edge computing
+  - aws iot
+  - adaptive offloading
+  - wearable healthcare
+license: MIT
+date-released: 2026-05-10
